@@ -5,6 +5,6 @@ packages:
 
 extra-deps:
 - git: https://github.com/fmidue/prolog
-  commit: 96d2ff0cc2d26ada866487c7ccf4d43a0f419153
+  commit: a7b38c03cdf3a2b24cf572151879cf39719a1e9f
 - fgl-5.8.1.1
 - graphviz-2999.20.1.0 # needed for newest revision
