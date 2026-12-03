@@ -70,7 +70,7 @@ resolutionStyle = GraphFormatting
 
 goalSet :: [Goal] -> TextItem
 goalSet xs = textItem $
-  "{"++ intercalate ", " (map format xs) ++"}"
+  "{ "++ intercalate ", " (map format xs) ++" }"
   where
     format (Struct "false" _) = "true"
     -- contains operator
